@@ -1,0 +1,8 @@
+<%- include('../partials/header') %>
+<ul>
+  <% books.forEach(book => { %>
+  <li><b><%= book.title %></b> - <%= book.status %></li>
+  <% }) %>
+</ul>
+
+<%- include('../partials/footer') %>

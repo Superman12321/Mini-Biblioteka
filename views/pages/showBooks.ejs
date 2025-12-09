@@ -1,0 +1,19 @@
+<%- include("../partials/header") %>
+
+<h2>Podgląd książek</h2>
+<ul>
+  <% books.forEach(book => { %>
+  <div id="book-<%= book._id %>" class="book-item">
+    <p>
+      <b>Tytuł:</b> <%= book.title %><br />
+      <b>Autor:</b> <%= book.author %><br />
+      <b>Rok:</b> <%= book.year %><br />
+      <b>Opis:</b> <%= book.description %><br />
+      <b>Status:</b> <%= book.status %><br />
+    </p>
+    <a href="/editBook/<%= book._id %>">Aktualizuj</a>
+    <a href="/deleteBook/<%= book._id %>">Usuń</a>
+    <hr />
+  </div>
+  <% }) %>
+</ul>

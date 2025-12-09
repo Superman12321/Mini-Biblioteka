@@ -1,0 +1,22 @@
+<%- include("../partials/header") %>
+
+<main>
+  <form action="/newBook" method="POST">
+    <h3>Dodaj książkę</h3>
+    <label for="title">Tytuł:</label><br />
+    <input type="text" id="title" name="title" /><br />
+    <label for="author">Autor:</label><br />
+    <input type="text" id="author" name="author" /><br />
+    <label for="year">Rok:</label><br />
+    <input type="number" id="year" name="year" /><br />
+    <label for="description">Opis:</label><br />
+    <textarea id="description" name="description"></textarea><br />
+    <select id="status" name="status">
+      <option value="available">Dostępna</option>
+      <option value="borrowed">Wypożyczona</option>
+    </select>
+    <input type="submit" value="Dodaj książkę" />
+  </form>
+</main>
+
+<%- include("../partials/footer") %>
